@@ -19,3 +19,4 @@ T6 macOS keychain prompt during docker build
 
 ## tools/
 V1-V4 VS Code project, git commit, publish to GitHub
+11 Clean shutdown: docker compose down (RAN 2 + Core 11 + network removed)
