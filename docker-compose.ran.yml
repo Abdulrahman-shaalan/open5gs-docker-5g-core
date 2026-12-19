@@ -1,0 +1,34 @@
+# Radio Access Network simulation (UERANSIM): 1 gNB + 1 UE
+# Start the core first (docker compose up -d), then:
+#   docker compose -f docker-compose.ran.yml up -d
+
+services:
+  gnb:
+    image: ueransim:local
+    container_name: gnb
+    restart: unless-stopped
+    command: ["nr-gnb", "-c", "/config/gnb.yaml"]
+    volumes:
+      - ./ueransim:/config:ro
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.20
+
+  ue:
+    image: ueransim:local
+    container_name: ue
+    restart: unless-stopped
+    command: ["nr-ue", "-c", "/config/ue.yaml"]
+    volumes:
+      - ./ueransim:/config:ro
+    cap_add: [NET_ADMIN]
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    depends_on: [gnb]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.21
+
+networks:
+  open5gs:
+    external: true

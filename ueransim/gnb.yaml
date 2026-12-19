@@ -1,0 +1,19 @@
+# UERANSIM gNB (simulated 5G base station)
+mcc: '999'
+mnc: '70'
+nci: '0x000000010'   # NR Cell Identity
+idLength: 32
+tac: 1
+
+linkIp: 10.10.0.20   # radio link with the UE (simulated)
+ngapIp: 10.10.0.20   # N2 interface towards the AMF
+gtpIp: 10.10.0.20    # N3 interface towards the UPF
+
+amfConfigs:
+  - address: 10.10.0.11
+    port: 38412
+
+slices:
+  - sst: 1
+
+ignoreStreamIds: true

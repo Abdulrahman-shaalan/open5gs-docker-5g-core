@@ -1,0 +1,22 @@
+# ---------- Stage 1: build UERANSIM from source ----------
+FROM ubuntu:22.04 AS build
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+        make g++ cmake git ca-certificates libsctp-dev lksctp-tools && \
+    rm -rf /var/lib/apt/lists/*
+RUN git clone --depth 1 https://github.com/aligungr/UERANSIM /UERANSIM
+WORKDIR /UERANSIM
+RUN make
+
+# ---------- Stage 2: small runtime image ----------
+FROM ubuntu:22.04
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+        libsctp1 lksctp-tools iproute2 iputils-ping curl ca-certificates && \
+    rm -rf /var/lib/apt/lists/*
+COPY --from=build /UERANSIM/build/ /ueransim/
+ENV PATH="/ueransim:${PATH}"
+WORKDIR /ueransim
+CMD ["bash"]

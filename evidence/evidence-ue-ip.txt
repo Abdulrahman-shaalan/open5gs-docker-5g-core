@@ -1,0 +1,6 @@
+3: uesimtun0: <POINTOPOINT,PROMISC,NOTRAILERS,UP,LOWER_UP> mtu 1400 qdisc pfifo_fast state UNKNOWN group default qlen 500
+    link/none 
+    inet 10.45.0.2/16 scope global uesimtun0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::4f3e:e1be:a1b3:4ba0/64 scope link stable-privacy 
+       valid_lft forever preferred_lft forever

@@ -1,0 +1,380 @@
+smf  | Open5GS daemon v2.8.0
+smf  | 
+smf  | [32m12/19 16:23:26.389[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/smf.yaml' (../lib/app/ogs-init.c:144)
+smf  | [32m12/19 16:23:26.457[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+smf  | [32m12/19 16:23:26.458[0m: [[33msmf[0m] [1;36mWARNING[0m: No diameter configuration (../src/smf/fd-path.c:30)
+smf  | [32m12/19 16:23:26.458[0m: [[33mgtp[0m] [1;32mINFO[0m: gtp_server() [10.10.0.12]:2123 (../lib/gtp/path.c:30)
+smf  | [32m12/19 16:23:26.458[0m: [[33mgtp[0m] [1;32mINFO[0m: gtp_server() [10.10.0.12]:2152 (../lib/gtp/path.c:30)
+smf  | [32m12/19 16:23:26.458[0m: [[33mpfcp[0m] [1;32mINFO[0m: pfcp_server() [10.10.0.12]:8805 (../lib/pfcp/path.c:30)
+smf  | [32m12/19 16:23:26.458[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nsmf-pdusession] (../lib/sbi/context.c:2012)
+smf  | [32m12/19 16:23:26.459[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.12]:7777 (../lib/sbi/nghttp2-server.c:454)
+smf  | [32m12/19 16:23:26.459[0m: [[33mapp[0m] [1;32mINFO[0m: SMF initialize...done (../src/smf/app.c:31)
+smf  | [32m12/19 16:23:26.464[0m: [[33msbi[0m] [1;32mINFO[0m: [84c14490-fbc8-41f1-9e1c-f7ddb2d3aef3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: [84c3ef88-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466101+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: [84c3f46a-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466174+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: [84c3f686-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466231+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: [84c3f8c0-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466285+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+smf  | [32m12/19 16:23:26.467[0m: [[33msbi[0m] [1;32mINFO[0m: [84c3faaa-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466335+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] (NRF-notify) NF registered (../lib/sbi/nnrf-handler.c:1310)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] (NRF-notify) NF Profile updated [type:UDM] (../lib/sbi/nnrf-handler.c:1348)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [UDM] NFInstance associated [84c70d8a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2498)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:80] (../lib/sbi/context.c:2503)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-sdm] NFService associated [84c7164a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;36mWARNING[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] (NRF-notify) NF has already been added [type:UDM] (../lib/sbi/nnrf-handler.c:1312)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] (NRF-notify) NF Profile updated [type:UDM] (../lib/sbi/nnrf-handler.c:1348)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [UDM] NFInstance associated [84c70d8a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2498)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;36mWARNING[0m: UnRef NF EndPoint(addr) [10.10.0.15:80] (../lib/sbi/context.c:2503)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:80] (../lib/sbi/context.c:2503)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-sdm] NFService associated [84c7164a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;36mWARNING[0m: UnRef NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-uecm] NFService associated [84c71604-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+smf  | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+smf  | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [84e07586-fbc8-41f1-a1df-577e24400cc0] (NRF-notify) NF registered (../lib/sbi/nnrf-handler.c:1310)
+smf  | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [84e07586-fbc8-41f1-a1df-577e24400cc0] (NRF-notify) NF Profile updated [type:AMF] (../lib/sbi/nnrf-handler.c:1348)
+smf  | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [AMF] NFInstance associated [84e07586-fbc8-41f1-a1df-577e24400cc0] (../lib/sbi/context.c:2498)
+smf  | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:80] (../lib/sbi/context.c:2503)
+smf  | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [namf-comm] NFService associated [84e11900-fbc8-41f1-a1df-577e24400cc0] (../lib/sbi/context.c:2138)
+smf  | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../lib/sbi/context.c:2141)
+smf  | [32m12/19 16:23:27.565[0m: [[33msbi[0m] [1;32mINFO[0m: [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (NRF-notify) NF registered (../lib/sbi/nnrf-handler.c:1310)
+smf  | [32m12/19 16:23:27.565[0m: [[33msbi[0m] [1;32mINFO[0m: [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (NRF-notify) NF Profile updated [type:PCF] (../lib/sbi/nnrf-handler.c:1348)
+smf  | [32m12/19 16:23:27.569[0m: [[33msbi[0m] [1;32mINFO[0m: [PCF] NFInstance associated [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2498)
+smf  | [32m12/19 16:23:27.569[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:80] (../lib/sbi/context.c:2503)
+smf  | [32m12/19 16:23:27.569[0m: [[33msbi[0m] [1;32mINFO[0m: [npcf-smpolicycontrol] NFService associated [8569b206-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2138)
+smf  | [32m12/19 16:23:27.569[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../lib/sbi/context.c:2141)
+smf  | [32m12/19 16:23:28.982[0m: [[33msmf[0m] [1;32mINFO[0m: PFCP associated [10.10.0.13]:8805 (../src/smf/pfcp-sm.c:189)
+upf  | Open5GS daemon v2.8.0
+upf  | 
+upf  | [32m12/19 16:23:26.751[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/upf.yaml' (../lib/app/ogs-init.c:144)
+upf  | [32m12/19 16:23:26.802[0m: [[33mpfcp[0m] [1;32mINFO[0m: pfcp_server() [10.10.0.13]:8805 (../lib/pfcp/path.c:30)
+upf  | [32m12/19 16:23:26.802[0m: [[33mgtp[0m] [1;32mINFO[0m: gtp_server() [10.10.0.13]:2152 (../lib/gtp/path.c:30)
+udm  | Open5GS daemon v2.8.0
+udm  | 
+upf  | [32m12/19 16:23:26.802[0m: [[33mapp[0m] [1;32mINFO[0m: UPF initialize...done (../src/upf/app.c:31)
+upf   | [32m12/19 16:23:28.982[0m: [[33mupf[0m] [1;32mINFO[0m: PFCP associated [10.10.0.12]:8805 (../src/upf/pfcp-sm.c:168)
+amf  | Open5GS daemon v2.8.0
+amf   | 
+amf   | [32m12/19 16:23:26.650[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/amf.yaml' (../lib/app/ogs-init.c:144)
+amf   | [32m12/19 16:23:26.656[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+amf   | [32m12/19 16:23:26.657[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [namf-comm] (../lib/sbi/context.c:2012)
+amf   | [32m12/19 16:23:26.657[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.11]:7777 (../lib/sbi/nghttp2-server.c:454)
+ausf  | Open5GS daemon v2.8.0
+ausf     | 
+amf   | [32m12/19 16:23:26.722[0m: [[33mamf[0m] [1;32mINFO[0m: ngap_server() [10.10.0.11]:38412 (../src/amf/ngap-sctp.c:61)
+amf      | [32m12/19 16:23:26.724[0m: [[33msbi[0m] [1;32mINFO[0m: [84e07586-fbc8-41f1-a1df-577e24400cc0] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb735a-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725020+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+ausf     | [32m12/19 16:23:26.516[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/ausf.yaml' (../lib/app/ogs-init.c:144)
+ausf     | [32m12/19 16:23:26.517[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+ausf     | [32m12/19 16:23:26.517[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nausf-auth] (../lib/sbi/context.c:2012)
+ausf     | [32m12/19 16:23:26.517[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.14]:7777 (../lib/sbi/nghttp2-server.c:454)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb75ee-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725074+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+udm  | [32m12/19 16:23:26.485[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/udm.yaml' (../lib/app/ogs-init.c:144)
+udr      | Open5GS daemon v2.8.0
+udr      | 
+ausf     | [32m12/19 16:23:26.517[0m: [[33mapp[0m] [1;32mINFO[0m: AUSF initialize...done (../src/ausf/app.c:31)
+ausf     | [32m12/19 16:23:26.520[0m: [[33msbi[0m] [1;32mINFO[0m: [84cbc596-fbc8-41f1-878b-8fb4aee8deb8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+ausf     | [32m12/19 16:23:26.522[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+udm      | [32m12/19 16:23:26.486[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+udm      | [32m12/19 16:23:26.486[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nudm-ueau] (../lib/sbi/context.c:2012)
+udm      | [32m12/19 16:23:26.486[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nudm-uecm] (../lib/sbi/context.c:2012)
+udm      | [32m12/19 16:23:26.486[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nudm-sdm] (../lib/sbi/context.c:2012)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb7b20-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725208+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+amf      | [32m12/19 16:23:26.725[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb7c7e-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725240+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+amf      | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+bsf      | Open5GS daemon v2.8.0
+amf      | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb7e40-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725285+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+udm      | [32m12/19 16:23:26.486[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.15]:7777 (../lib/sbi/nghttp2-server.c:454)
+bsf      | 
+nrf      | Open5GS daemon v2.8.0
+nrf      | 
+nrf      | [32m12/19 16:23:26.210[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/nrf.yaml' (../lib/app/ogs-init.c:144)
+nssf  | Open5GS daemon v2.8.0
+udr      | [32m12/19 16:23:26.649[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/udr.yaml' (../lib/app/ogs-init.c:144)
+udr      | [32m12/19 16:23:26.652[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+udr      | [32m12/19 16:23:26.653[0m: [[33mdbi[0m] [1;36mWARNING[0m: Failed to connect to server [mongodb://10.10.0.2/open5gs] (../lib/dbi/ogs-mongoc.c:120)
+udm      | [32m12/19 16:23:26.487[0m: [[33mapp[0m] [1;32mINFO[0m: UDM initialize...done (../src/udm/app.c:31)
+udm      | [32m12/19 16:23:26.489[0m: [[33msbi[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+udm      | [32m12/19 16:23:26.490[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+ausf     | [32m12/19 16:23:26.522[0m: [[33msbi[0m] [1;32mINFO[0m: [84cc43a4-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.520664+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+ausf     | [32m12/19 16:23:26.522[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+ausf     | [32m12/19 16:23:26.522[0m: [[33msbi[0m] [1;32mINFO[0m: [84cc47b4-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.520733+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+udr      | [32m12/19 16:23:26.653[0m: [[33mapp[0m] [1;36mWARNING[0m: Failed to initialize UDR (../src/udr/app.c:28)
+udr      | Open5GS daemon v2.8.0
+udr      | 
+udr      | [32m12/19 16:23:27.069[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/udr.yaml' (../lib/app/ogs-init.c:144)
+nssf     | 
+nssf     | [32m12/19 16:23:26.527[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/nssf.yaml' (../lib/app/ogs-init.c:144)
+nrf      | [32m12/19 16:23:26.215[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nnrf-nfm] (../lib/sbi/context.c:2012)
+nrf      | [32m12/19 16:23:26.216[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nnrf-disc] (../lib/sbi/context.c:2012)
+nrf      | [32m12/19 16:23:26.217[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.10]:7777 (../lib/sbi/nghttp2-server.c:454)
+bsf      | [32m12/19 16:23:26.554[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/bsf.yaml' (../lib/app/ogs-init.c:144)
+bsf      | [32m12/19 16:23:26.555[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+bsf      | [32m12/19 16:23:26.555[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nbsf-management] (../lib/sbi/context.c:2012)
+nssf     | [32m12/19 16:23:26.528[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+nssf     | [32m12/19 16:23:26.528[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nnssf-nsselection] (../lib/sbi/context.c:2012)
+nssf     | [32m12/19 16:23:26.528[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.18]:7777 (../lib/sbi/nghttp2-server.c:454)
+nssf     | [32m12/19 16:23:26.528[0m: [[33mapp[0m] [1;32mINFO[0m: NSSF initialize...done (../src/nssf/app.c:31)
+nssf     | [32m12/19 16:23:26.529[0m: [[33msbi[0m] [1;32mINFO[0m: [84cd6784-fbc8-41f1-9b72-31faaf3aeb1b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+nssf     | [32m12/19 16:23:26.530[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.990+00:00"},"s":"I",  "c":"CONTROL",  "id":23285,   "ctx":"-","msg":"Automatically disabling TLS 1.0, to force-enable TLS 1.0 specify --sslDisabledProtocols 'none'"}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.990+00:00"},"s":"I",  "c":"NETWORK",  "id":4915701, "ctx":"main","msg":"Initialized wire specification","attr":{"spec":{"incomingExternalClient":{"minWireVersion":0,"maxWireVersion":17},"incomingInternalClient":{"minWireVersion":0,"maxWireVersion":17},"outgoing":{"minWireVersion":6,"maxWireVersion":17},"isInternalClient":true}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.991+00:00"},"s":"I",  "c":"NETWORK",  "id":4648601, "ctx":"main","msg":"Implicit TCP FastOpen unavailable. If TCP FastOpen is required, set tcpFastOpenServer, tcpFastOpenClient, and tcpFastOpenQueueSize."}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.992+00:00"},"s":"I",  "c":"REPL",     "id":5123008, "ctx":"main","msg":"Successfully registered PrimaryOnlyService","attr":{"service":"TenantMigrationDonorService","namespace":"config.tenantMigrationDonors"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.992+00:00"},"s":"I",  "c":"REPL",     "id":5123008, "ctx":"main","msg":"Successfully registered PrimaryOnlyService","attr":{"service":"TenantMigrationRecipientService","namespace":"config.tenantMigrationRecipients"}}
+amf      | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+amf      | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb86b0-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725502+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+amf      | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+bsf      | [32m12/19 16:23:26.556[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.19]:7777 (../lib/sbi/nghttp2-server.c:454)
+bsf      | [32m12/19 16:23:26.556[0m: [[33mapp[0m] [1;32mINFO[0m: BSF initialize...done (../src/bsf/app.c:31)
+bsf      | [32m12/19 16:23:26.557[0m: [[33msbi[0m] [1;32mINFO[0m: [84d19e6c-fbc8-41f1-a324-dd4a89d8dd7b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+bsf      | [32m12/19 16:23:26.557[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+bsf      | [32m12/19 16:23:26.557[0m: [[33msbi[0m] [1;32mINFO[0m: [84d1e494-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.557541+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.992+00:00"},"s":"I",  "c":"REPL",     "id":5123008, "ctx":"main","msg":"Successfully registered PrimaryOnlyService","attr":{"service":"ShardSplitDonorService","namespace":"config.tenantSplitDonors"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.992+00:00"},"s":"I",  "c":"CONTROL",  "id":5945603, "ctx":"main","msg":"Multi threading initialized"}
+nssf     | [32m12/19 16:23:26.530[0m: [[33msbi[0m] [1;32mINFO[0m: [84cda906-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.529778+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+udr      | [32m12/19 16:23:27.071[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+udr      | [32m12/19 16:23:27.071[0m: [[33mdbi[0m] [1;36mWARNING[0m: Failed to connect to server [mongodb://10.10.0.2/open5gs] (../lib/dbi/ogs-mongoc.c:120)
+pcf      | Open5GS daemon v2.8.0
+pcf      | 
+pcf      | [32m12/19 16:23:26.649[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/pcf.yaml' (../lib/app/ogs-init.c:144)
+pcf      | [32m12/19 16:23:26.652[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: [UDM] NFInstance associated [84c70d8a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2498)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:80] (../lib/sbi/context.c:2503)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-ueau] NFService associated [84c7156e-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-uecm] NFService associated [84c71604-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+udr      | [32m12/19 16:23:27.071[0m: [[33mapp[0m] [1;36mWARNING[0m: Failed to initialize UDR (../src/udr/app.c:28)
+udr      | Open5GS daemon v2.8.0
+udr      | 
+udr      | [32m12/19 16:23:27.532[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/udr.yaml' (../lib/app/ogs-init.c:144)
+udr      | [32m12/19 16:23:27.535[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+udr      | [32m12/19 16:23:27.538[0m: [[33mdbi[0m] [1;32mINFO[0m: MongoDB URI: 'mongodb://10.10.0.2/open5gs' (../lib/dbi/ogs-mongoc.c:128)
+udr      | [32m12/19 16:23:27.538[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nudr-dr] (../lib/sbi/context.c:2012)
+pcf      | [32m12/19 16:23:26.653[0m: [[33mdbi[0m] [1;36mWARNING[0m: Failed to connect to server [mongodb://10.10.0.2/open5gs] (../lib/dbi/ogs-mongoc.c:120)
+pcf      | [32m12/19 16:23:26.653[0m: [[33mapp[0m] [1;33mERROR[0m: Failed to initialize PCF (../src/pcf/app.c:28)
+pcf      | Open5GS daemon v2.8.0
+pcf      | 
+amf      | [32m12/19 16:23:26.726[0m: [[33msbi[0m] [1;32mINFO[0m: [84eb89b2-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725580+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: [84c14490-fbc8-41f1-9e1c-f7ddb2d3aef3] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+nrf      | [32m12/19 16:23:26.218[0m: [[33mapp[0m] [1;32mINFO[0m: NRF initialize...done (../src/nrf/app.c:31)
+nrf      | [32m12/19 16:23:26.462[0m: [[33msbi[0m] [1;32mINFO[0m: [SMF] NFInstance associated [84c14490-fbc8-41f1-9e1c-f7ddb2d3aef3] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:26.462[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:26.462[0m: [[33msbi[0m] [1;32mINFO[0m: [nsmf-pdusession] NFService associated [84c2d06c-fbc8-41f1-9e1c-f7ddb2d3aef3] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:26.462[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.463[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c14490-fbc8-41f1-9e1c-f7ddb2d3aef3] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c3ef88-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466101+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c3f46a-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466174+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+pcf      | [32m12/19 16:23:27.083[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/pcf.yaml' (../lib/app/ogs-init.c:144)
+pcf      | [32m12/19 16:23:27.084[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+pcf      | [32m12/19 16:23:27.084[0m: [[33mdbi[0m] [1;36mWARNING[0m: Failed to connect to server [mongodb://10.10.0.2/open5gs] (../lib/dbi/ogs-mongoc.c:120)
+pcf      | [32m12/19 16:23:27.084[0m: [[33mapp[0m] [1;33mERROR[0m: Failed to initialize PCF (../src/pcf/app.c:28)
+pcf      | Open5GS daemon v2.8.0
+pcf      | 
+pcf      | [32m12/19 16:23:27.547[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/etc/open5gs/custom/pcf.yaml' (../lib/app/ogs-init.c:144)
+pcf      | [32m12/19 16:23:27.549[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/context.c:451)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: [SMF] NFInstance associated [84c14490-fbc8-41f1-9e1c-f7ddb2d3aef3] (../lib/sbi/context.c:2498)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:80] (../lib/sbi/context.c:2503)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: [nsmf-pdusession] NFService associated [84c2d06c-fbc8-41f1-9e1c-f7ddb2d3aef3] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../lib/sbi/context.c:2141)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+udr      | [32m12/19 16:23:27.539[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.16]:7777 (../lib/sbi/nghttp2-server.c:454)
+udr      | [32m12/19 16:23:27.539[0m: [[33mapp[0m] [1;32mINFO[0m: UDR initialize...done (../src/udr/app.c:31)
+udr      | [32m12/19 16:23:27.543[0m: [[33msbi[0m] [1;32mINFO[0m: [85671834-fbc8-41f1-b665-cbf4eabbc1d2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+udr      | [32m12/19 16:23:27.546[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+udr      | [32m12/19 16:23:27.546[0m: [[33msbi[0m] [1;32mINFO[0m: [8568a6c2-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.545756+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+udm      | [32m12/19 16:23:26.491[0m: [[33msbi[0m] [1;32mINFO[0m: [84c7b08c-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.490659+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c3f686-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466231+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../src/nrf/nnrf-handler.c:665)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: [UDM] NFInstance associated [84c70d8a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2498)
+amf      | [32m12/19 16:23:26.727[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:80] (../lib/sbi/context.c:2503)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-ueau] NFService associated [84c7156e-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-uecm] NFService associated [84c71604-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-sdm] NFService associated [84c7164a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [84cbc596-fbc8-41f1-878b-8fb4aee8deb8] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [AUSF] NFInstance associated [84cbc596-fbc8-41f1-878b-8fb4aee8deb8] (../lib/sbi/context.c:2498)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.14:80] (../lib/sbi/context.c:2503)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [nausf-auth] NFService associated [84cbca96-fbc8-41f1-878b-8fb4aee8deb8] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.14:7777] (../lib/sbi/context.c:2141)
+udm      | [32m12/19 16:23:26.491[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+udm      | [32m12/19 16:23:26.491[0m: [[33msbi[0m] [1;32mINFO[0m: [84c7b50a-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.490766+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+udm      | [32m12/19 16:23:27.543[0m: [[33msbi[0m] [1;32mINFO[0m: [85671834-fbc8-41f1-b665-cbf4eabbc1d2] (NRF-notify) NF registered (../lib/sbi/nnrf-handler.c:1310)
+udm      | [32m12/19 16:23:27.543[0m: [[33msbi[0m] [1;32mINFO[0m: [85671834-fbc8-41f1-b665-cbf4eabbc1d2] (NRF-notify) NF Profile updated [type:UDR] (../lib/sbi/nnrf-handler.c:1348)
+udm      | [32m12/19 16:23:27.543[0m: [[33msbi[0m] [1;32mINFO[0m: [UDR] NFInstance associated [85671834-fbc8-41f1-b665-cbf4eabbc1d2] (../lib/sbi/context.c:2498)
+udm      | [32m12/19 16:23:27.543[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:80] (../lib/sbi/context.c:2503)
+udm      | [32m12/19 16:23:27.543[0m: [[33msbi[0m] [1;32mINFO[0m: [nudr-dr] NFService associated [8567a614-fbc8-41f1-b665-cbf4eabbc1d2] (../lib/sbi/context.c:2138)
+pcf      | [32m12/19 16:23:27.552[0m: [[33mdbi[0m] [1;32mINFO[0m: MongoDB URI: 'mongodb://10.10.0.2/open5gs' (../lib/dbi/ogs-mongoc.c:128)
+pcf      | [32m12/19 16:23:27.552[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [npcf-am-policy-control] (../lib/sbi/context.c:2012)
+pcf      | [32m12/19 16:23:27.552[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [npcf-smpolicycontrol] (../lib/sbi/context.c:2012)
+pcf      | [32m12/19 16:23:27.552[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [npcf-policyauthorization] (../lib/sbi/context.c:2012)
+pcf      | [32m12/19 16:23:27.552[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.10.0.17]:7777 (../lib/sbi/nghttp2-server.c:454)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-sdm] NFService associated [84c7164a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+ausf     | [32m12/19 16:23:26.524[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+udm      | [32m12/19 16:23:27.545[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c3f8c0-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466285+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.12:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.466[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c3faaa-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.466335+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: [UDM] NFInstance associated [84c70d8a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2498)
+pcf      | [32m12/19 16:23:27.553[0m: [[33mapp[0m] [1;32mINFO[0m: PCF initialize...done (../src/pcf/app.c:31)
+pcf      | [32m12/19 16:23:27.568[0m: [[33msbi[0m] [1;32mINFO[0m: [85693dd0-fbc8-41f1-aee0-6155b358bdb4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:368)
+pcf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+pcf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: [856caa9c-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.572047+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.993+00:00"},"s":"I",  "c":"CONTROL",  "id":4615611, "ctx":"initandlisten","msg":"MongoDB starting","attr":{"pid":1,"port":27017,"dbPath":"/data/db","architecture":"64-bit","host":"f119136626aa"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.993+00:00"},"s":"I",  "c":"CONTROL",  "id":23403,   "ctx":"initandlisten","msg":"Build Info","attr":{"buildInfo":{"version":"6.0.28","gitVersion":"ef888a6df901622004aeb4b7362e007b8c4299da","openSSLVersion":"OpenSSL 3.0.2 15 Mar 2022","modules":[],"allocator":"tcmalloc","environment":{"distmod":"ubuntu2204","distarch":"aarch64","target_arch":"aarch64"}}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.993+00:00"},"s":"I",  "c":"CONTROL",  "id":51765,   "ctx":"initandlisten","msg":"Operating System","attr":{"os":{"name":"Ubuntu","version":"22.04"}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.993+00:00"},"s":"I",  "c":"CONTROL",  "id":21951,   "ctx":"initandlisten","msg":"Options set by command line","attr":{"options":{"net":{"bindIp":"*"}}}}
+pcf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+pcf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: [856cbdd4-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.572367+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+pcf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.10:7777] (../lib/sbi/nnrf-handler.c:1113)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:25.994+00:00"},"s":"I",  "c":"STORAGE",  "id":22315,   "ctx":"initandlisten","msg":"Opening WiredTiger","attr":{"config":"create,cache_size=1481M,session_max=33000,eviction=(threads_min=4,threads_max=4),config_base=false,statistics=(fast),log=(enabled=true,remove=true,path=journal,compressor=snappy),builtin_extension_config=(zstd=(compression_level=6)),file_manager=(close_idle_time=600,close_scan_interval=10,close_handle_minimum=2000),statistics_log=(wait=0),json_output=(error,message),verbose=[recovery_progress:1,checkpoint_progress:1,compact_progress:1,backup:0,checkpoint:0,compact:0,evict:0,history_store:0,recovery:0,rts:0,salvage:0,tiered:0,timestamp:0,transaction:0,verify:0,log:0],"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.281+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1797697407,"ts_usec":280947,"thread":"1:0xffffbf279040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","category_id":30,"verbose_level":"DEBUG","verbose_level_id":1,"msg":"recovery log replay has successfully finished and ran for 0 milliseconds"}}}
+pcf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: [856cc5cc-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.572664+00:00 [duration:86400000000,validity:86400.000000,patch:43200.000000] (../lib/sbi/nnrf-handler.c:1032)
+pcf      | [32m12/19 16:23:27.594[0m: [[33msbi[0m] [1;32mINFO[0m: [84d19e6c-fbc8-41f1-a324-dd4a89d8dd7b] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+pcf      | [32m12/19 16:23:27.594[0m: [[33msbi[0m] [1;32mINFO[0m: [BSF] NFInstance associated [84d19e6c-fbc8-41f1-a324-dd4a89d8dd7b] (../lib/sbi/context.c:2498)
+pcf      | [32m12/19 16:23:27.594[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.19:80] (../lib/sbi/context.c:2503)
+pcf      | [32m12/19 16:23:27.594[0m: [[33msbi[0m] [1;32mINFO[0m: [nbsf-management] NFService associated [84d1a4ac-fbc8-41f1-a324-dd4a89d8dd7b] (../lib/sbi/context.c:2138)
+pcf      | [32m12/19 16:23:27.594[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.19:7777] (../lib/sbi/context.c:2141)
+pcf      | [32m12/19 16:23:27.599[0m: [[33msbi[0m] [1;32mINFO[0m: [85671834-fbc8-41f1-b665-cbf4eabbc1d2] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+pcf      | [32m12/19 16:23:27.600[0m: [[33msbi[0m] [1;32mINFO[0m: [UDR] NFInstance associated [85671834-fbc8-41f1-b665-cbf4eabbc1d2] (../lib/sbi/context.c:2498)
+pcf      | [32m12/19 16:23:27.600[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:80] (../lib/sbi/context.c:2503)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [84cd6784-fbc8-41f1-9b72-31faaf3aeb1b] (NRF-profile-get) NF registered (../lib/sbi/nf-sm.c:104)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [NSSF] NFInstance associated [84cd6784-fbc8-41f1-9b72-31faaf3aeb1b] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-ueau] NFService associated [84c7156e-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-uecm] NFService associated [84c71604-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: [nudm-sdm] NFService associated [84c7164a-fbc8-41f1-add4-3321024d0926] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.18:80] (../lib/sbi/context.c:2503)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: [nnssf-nsselection] NFService associated [84cd6c02-fbc8-41f1-9b72-31faaf3aeb1b] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:26.728[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.18:7777] (../lib/sbi/context.c:2141)
+amf      | [32m12/19 16:23:26.729[0m: [[33msctp[0m] [1;32mINFO[0m: AMF initialize...done (../src/amf/app.c:33)
+amf      | [32m12/19 16:23:27.574[0m: [[33msbi[0m] [1;32mINFO[0m: [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (NRF-notify) NF registered (../lib/sbi/nnrf-handler.c:1310)
+amf      | [32m12/19 16:23:27.575[0m: [[33msbi[0m] [1;32mINFO[0m: [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (NRF-notify) NF Profile updated [type:PCF] (../lib/sbi/nnrf-handler.c:1348)
+amf      | [32m12/19 16:23:27.576[0m: [[33msbi[0m] [1;32mINFO[0m: [PCF] NFInstance associated [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2498)
+amf      | [32m12/19 16:23:27.576[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:80] (../lib/sbi/context.c:2503)
+amf      | [32m12/19 16:23:27.577[0m: [[33msbi[0m] [1;32mINFO[0m: [npcf-am-policy-control] NFService associated [8569af9a-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2138)
+amf      | [32m12/19 16:23:27.578[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.488[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.488[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c70d8a-fbc8-41f1-add4-3321024d0926] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:26.490[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.490[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c7b08c-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.490659+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.490[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.15:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.490[0m: [[33mnrf[0m] [1;32mINFO[0m: [84c7b50a-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.490766+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.519[0m: [[33msbi[0m] [1;32mINFO[0m: [AUSF] NFInstance associated [84cbc596-fbc8-41f1-878b-8fb4aee8deb8] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:26.519[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.14:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:26.519[0m: [[33msbi[0m] [1;32mINFO[0m: [nausf-auth] NFService associated [84cbca96-fbc8-41f1-878b-8fb4aee8deb8] (../lib/sbi/context.c:2138)
+pcf      | [32m12/19 16:23:27.600[0m: [[33msbi[0m] [1;32mINFO[0m: [nudr-dr] NFService associated [8567a614-fbc8-41f1-b665-cbf4eabbc1d2] (../lib/sbi/context.c:2138)
+pcf      | [32m12/19 16:23:27.600[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.519[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.14:7777] (../lib/sbi/context.c:2141)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.282+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1797697407,"ts_usec":282092,"thread":"1:0xffffbf279040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","category_id":30,"verbose_level":"DEBUG","verbose_level_id":1,"msg":"Set global recovery timestamp: (0, 0)"}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.282+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1797697407,"ts_usec":282148,"thread":"1:0xffffbf279040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","category_id":30,"verbose_level":"DEBUG","verbose_level_id":1,"msg":"Set global oldest timestamp: (0, 0)"}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.282+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1797697407,"ts_usec":282666,"thread":"1:0xffffbf279040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","category_id":30,"verbose_level":"DEBUG","verbose_level_id":1,"msg":"recovery was completed successfully and took 2ms, including 0ms for the log replay, 0ms for the rollback to stable, and 0ms for the checkpoint."}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.293+00:00"},"s":"I",  "c":"STORAGE",  "id":4795906, "ctx":"initandlisten","msg":"WiredTiger opened","attr":{"durationMillis":1299}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.294+00:00"},"s":"I",  "c":"RECOVERY", "id":23987,   "ctx":"initandlisten","msg":"WiredTiger recoveryTimestamp","attr":{"recoveryTimestamp":{"$timestamp":{"t":0,"i":0}}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.321+00:00"},"s":"W",  "c":"CONTROL",  "id":22120,   "ctx":"initandlisten","msg":"Access control is not enabled for the database. Read and write access to data and configuration is unrestricted","tags":["startupWarnings"]}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.321+00:00"},"s":"W",  "c":"CONTROL",  "id":22184,   "ctx":"initandlisten","msg":"Soft rlimits for open file descriptors too low","attr":{"currentValue":20480,"recommendedMinimum":64000},"tags":["startupWarnings"]}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.322+00:00"},"s":"I",  "c":"STORAGE",  "id":20320,   "ctx":"initandlisten","msg":"createCollection","attr":{"namespace":"admin.system.version","uuidDisposition":"provided","uuid":{"uuid":{"$uuid":"0a2dbcff-29ff-41e4-b80b-8de9b14fa8c2"}},"options":{"uuid":{"$uuid":"0a2dbcff-29ff-41e4-b80b-8de9b14fa8c2"}}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.338+00:00"},"s":"I",  "c":"INDEX",    "id":20345,   "ctx":"initandlisten","msg":"Index build: done building","attr":{"buildUUID":null,"collectionUUID":{"uuid":{"$uuid":"0a2dbcff-29ff-41e4-b80b-8de9b14fa8c2"}},"namespace":"admin.system.version","index":"_id_","ident":"index-1-8885978907722410088","collectionIdent":"collection-0-8885978907722410088","commitTimestamp":null}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.338+00:00"},"s":"I",  "c":"REPL",     "id":20459,   "ctx":"initandlisten","msg":"Setting featureCompatibilityVersion","attr":{"newVersion":"6.0"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.338+00:00"},"s":"I",  "c":"REPL",     "id":5853300, "ctx":"initandlisten","msg":"current featureCompatibilityVersion value","attr":{"featureCompatibilityVersion":"6.0","context":"setFCV"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.339+00:00"},"s":"I",  "c":"NETWORK",  "id":4915702, "ctx":"initandlisten","msg":"Updated wire specification","attr":{"oldSpec":{"incomingExternalClient":{"minWireVersion":0,"maxWireVersion":17},"incomingInternalClient":{"minWireVersion":0,"maxWireVersion":17},"outgoing":{"minWireVersion":6,"maxWireVersion":17},"isInternalClient":true},"newSpec":{"incomingExternalClient":{"minWireVersion":0,"maxWireVersion":17},"incomingInternalClient":{"minWireVersion":17,"maxWireVersion":17},"outgoing":{"minWireVersion":17,"maxWireVersion":17},"isInternalClient":true}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.339+00:00"},"s":"I",  "c":"NETWORK",  "id":4915702, "ctx":"initandlisten","msg":"Updated wire specification","attr":{"oldSpec":{"incomingExternalClient":{"minWireVersion":0,"maxWireVersion":17},"incomingInternalClient":{"minWireVersion":17,"maxWireVersion":17},"outgoing":{"minWireVersion":17,"maxWireVersion":17},"isInternalClient":true},"newSpec":{"incomingExternalClient":{"minWireVersion":0,"maxWireVersion":17},"incomingInternalClient":{"minWireVersion":17,"maxWireVersion":17},"outgoing":{"minWireVersion":17,"maxWireVersion":17},"isInternalClient":true}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.339+00:00"},"s":"I",  "c":"REPL",     "id":5853300, "ctx":"initandlisten","msg":"current featureCompatibilityVersion value","attr":{"featureCompatibilityVersion":"6.0","context":"startup"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.339+00:00"},"s":"I",  "c":"STORAGE",  "id":5071100, "ctx":"initandlisten","msg":"Clearing temp directory"}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.339+00:00"},"s":"I",  "c":"CONTROL",  "id":20536,   "ctx":"initandlisten","msg":"Flow Control is enabled on this deployment"}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.340+00:00"},"s":"I",  "c":"FTDC",     "id":20625,   "ctx":"initandlisten","msg":"Initializing full-time diagnostic data capture","attr":{"dataDirectory":"/data/db/diagnostic.data"}}
+nrf      | [32m12/19 16:23:26.519[0m: [[33mnrf[0m] [1;32mINFO[0m: [84cbc596-fbc8-41f1-878b-8fb4aee8deb8] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:26.520[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.14:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.520[0m: [[33mnrf[0m] [1;32mINFO[0m: [84cc43a4-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.520664+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.520[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.14:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.520[0m: [[33mnrf[0m] [1;32mINFO[0m: [84cc47b4-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.520733+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.529[0m: [[33msbi[0m] [1;32mINFO[0m: [NSSF] NFInstance associated [84cd6784-fbc8-41f1-9b72-31faaf3aeb1b] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:26.529[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.18:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:26.529[0m: [[33msbi[0m] [1;32mINFO[0m: [nnssf-nsselection] NFService associated [84cd6c02-fbc8-41f1-9b72-31faaf3aeb1b] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:26.529[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.18:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.529[0m: [[33mnrf[0m] [1;32mINFO[0m: [84cd6784-fbc8-41f1-9b72-31faaf3aeb1b] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:26.529[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.18:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.529[0m: [[33mnrf[0m] [1;32mINFO[0m: [84cda906-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.529778+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.346+00:00"},"s":"I",  "c":"STORAGE",  "id":20320,   "ctx":"initandlisten","msg":"createCollection","attr":{"namespace":"local.startup_log","uuidDisposition":"generated","uuid":{"uuid":{"$uuid":"ef1f8437-20cb-49a3-995a-50c5c5f096b3"}},"options":{"capped":true,"size":10485760}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.361+00:00"},"s":"I",  "c":"INDEX",    "id":20345,   "ctx":"initandlisten","msg":"Index build: done building","attr":{"buildUUID":null,"collectionUUID":{"uuid":{"$uuid":"ef1f8437-20cb-49a3-995a-50c5c5f096b3"}},"namespace":"local.startup_log","index":"_id_","ident":"index-3-8885978907722410088","collectionIdent":"collection-2-8885978907722410088","commitTimestamp":null}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.361+00:00"},"s":"I",  "c":"REPL",     "id":6015317, "ctx":"initandlisten","msg":"Setting new configuration state","attr":{"newState":"ConfigReplicationDisabled","oldState":"ConfigPreStart"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.361+00:00"},"s":"I",  "c":"STORAGE",  "id":22262,   "ctx":"initandlisten","msg":"Timestamp monitor starting"}
+nrf      | [32m12/19 16:23:26.556[0m: [[33msbi[0m] [1;32mINFO[0m: [BSF] NFInstance associated [84d19e6c-fbc8-41f1-a324-dd4a89d8dd7b] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:26.556[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.19:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:26.556[0m: [[33msbi[0m] [1;32mINFO[0m: [nbsf-management] NFService associated [84d1a4ac-fbc8-41f1-a324-dd4a89d8dd7b] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:26.557[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.19:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.557[0m: [[33mnrf[0m] [1;32mINFO[0m: [84d19e6c-fbc8-41f1-a324-dd4a89d8dd7b] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:26.557[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.19:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.557[0m: [[33mnrf[0m] [1;32mINFO[0m: [84d1e494-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.557541+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.723[0m: [[33msbi[0m] [1;32mINFO[0m: [AMF] NFInstance associated [84e07586-fbc8-41f1-a1df-577e24400cc0] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:26.723[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:26.723[0m: [[33msbi[0m] [1;32mINFO[0m: [namf-comm] NFService associated [84e11900-fbc8-41f1-a1df-577e24400cc0] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:26.723[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:26.723[0m: [[33mnrf[0m] [1;32mINFO[0m: [84e07586-fbc8-41f1-a1df-577e24400cc0] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb735a-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725020+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb75ee-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725074+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb7b20-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725208+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb7c7e-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725240+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb7e40-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725285+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb86b0-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725502+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.11:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:26.725[0m: [[33mnrf[0m] [1;32mINFO[0m: [84eb89b2-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:26.725580+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:27.541[0m: [[33msbi[0m] [1;32mINFO[0m: [UDR] NFInstance associated [85671834-fbc8-41f1-b665-cbf4eabbc1d2] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:27.541[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:27.541[0m: [[33msbi[0m] [1;32mINFO[0m: [nudr-dr] NFService associated [8567a614-fbc8-41f1-b665-cbf4eabbc1d2] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:27.541[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:27.541[0m: [[33mnrf[0m] [1;32mINFO[0m: [85671834-fbc8-41f1-b665-cbf4eabbc1d2] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:27.545[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.16:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:27.545[0m: [[33mnrf[0m] [1;32mINFO[0m: [8568a6c2-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.545756+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.364+00:00"},"s":"I",  "c":"NETWORK",  "id":23015,   "ctx":"listener","msg":"Listening on","attr":{"address":"/tmp/mongodb-27017.sock"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.365+00:00"},"s":"I",  "c":"NETWORK",  "id":23015,   "ctx":"listener","msg":"Listening on","attr":{"address":"0.0.0.0"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.365+00:00"},"s":"I",  "c":"NETWORK",  "id":23016,   "ctx":"listener","msg":"Waiting for connections","attr":{"port":27017,"ssl":"off"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.366+00:00"},"s":"I",  "c":"CONTROL",  "id":8423403, "ctx":"initandlisten","msg":"mongod startup complete","attr":{"Summary of time elapsed":{"Startup from clean shutdown?":true,"Statistics":{"Transport layer setup":"0 ms","Run initial syncer crash recovery":"0 ms","Create storage engine lock file in the data directory":"0 ms","Create storage engine lock file in the data directory":"0 ms","Get metadata describing storage engine":"0 ms","Get metadata describing storage engine":"0 ms","Create storage engine":"0 ms","Create storage engine":"1320 ms","Write current PID to file":"0 ms","Write current PID to file":"0 ms","Write a new metadata for storage engine":"0 ms","Write a new metadata for storage engine":"0 ms","Initialize FCV before rebuilding indexes":"0 ms","Initialize FCV before rebuilding indexes":"0 ms","Drop abandoned idents and get back indexes that need to be rebuilt or builds that need to be restarted":"0 ms","Drop abandoned idents and get back indexes that need to be rebuilt or builds that need to be restarted":"0 ms","Rebuild indexes for collections":"0 ms","Rebuild indexes for collections":"0 ms","Build user and roles graph":"0 ms","Set up the background thread pool responsible for waiting for opTimes to be majority committed":"0 ms","Start up the replication coordinator":"0 ms","Start transport layer":"2 ms","_initAndListen total elapsed time":"1372 ms"}}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.367+00:00"},"s":"I",  "c":"STORAGE",  "id":20320,   "ctx":"LogicalSessionCacheRefresh","msg":"createCollection","attr":{"namespace":"config.system.sessions","uuidDisposition":"generated","uuid":{"uuid":{"$uuid":"215f8701-74d2-47ba-b28f-87b11b29f096"}},"options":{}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.368+00:00"},"s":"I",  "c":"CONTROL",  "id":20712,   "ctx":"LogicalSessionCacheReap","msg":"Sessions collection is not set up; waiting until next sessions reap interval","attr":{"error":"NamespaceNotFound: config.system.sessions does not exist"}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.448+00:00"},"s":"I",  "c":"INDEX",    "id":20345,   "ctx":"LogicalSessionCacheRefresh","msg":"Index build: done building","attr":{"buildUUID":null,"collectionUUID":{"uuid":{"$uuid":"215f8701-74d2-47ba-b28f-87b11b29f096"}},"namespace":"config.system.sessions","index":"_id_","ident":"index-5-8885978907722410088","collectionIdent":"collection-4-8885978907722410088","commitTimestamp":null}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.448+00:00"},"s":"I",  "c":"INDEX",    "id":20345,   "ctx":"LogicalSessionCacheRefresh","msg":"Index build: done building","attr":{"buildUUID":null,"collectionUUID":{"uuid":{"$uuid":"215f8701-74d2-47ba-b28f-87b11b29f096"}},"namespace":"config.system.sessions","index":"lsidTTLIndex","ident":"index-6-8885978907722410088","collectionIdent":"collection-4-8885978907722410088","commitTimestamp":null}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.536+00:00"},"s":"I",  "c":"NETWORK",  "id":22943,   "ctx":"listener","msg":"Connection accepted","attr":{"remote":"10.10.0.16:49222","uuid":"d7185f84-5058-48b2-9d9d-283c50e02586","connectionId":1,"connectionCount":1}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.537+00:00"},"s":"I",  "c":"NETWORK",  "id":51800,   "ctx":"conn1","msg":"client metadata","attr":{"remote":"10.10.0.16:49222","client":"conn1","negotiatedCompressors":[],"doc":{"driver":{"name":"mongoc","version":"1.21.0"},"os":{"type":"Linux","name":"Ubuntu","version":"22.04","architecture":"aarch64"},"platform":"cfg=0x03a15e80e9 posix=200809 stdc=201710 CC=GCC 11.2.0"}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.550+00:00"},"s":"I",  "c":"NETWORK",  "id":22943,   "ctx":"listener","msg":"Connection accepted","attr":{"remote":"10.10.0.17:53588","uuid":"7417d205-c6d7-44be-a913-fe27a66b7ea0","connectionId":2,"connectionCount":2}}
+mongodb  | {"t":{"$date":"2026-12-19T16:23:27.551+00:00"},"s":"I",  "c":"NETWORK",  "id":51800,   "ctx":"conn2","msg":"client metadata","attr":{"remote":"10.10.0.17:53588","client":"conn2","negotiatedCompressors":[],"doc":{"driver":{"name":"mongoc","version":"1.21.0"},"os":{"type":"Linux","name":"Ubuntu","version":"22.04","architecture":"aarch64"},"platform":"cfg=0x03a15e80e9 posix=200809 stdc=201710 CC=GCC 11.2.0"}}}
+mongodb  | {"t":{"$date":"2026-12-19T16:24:27.329+00:00"},"s":"I",  "c":"WTCHKPT",  "id":22430,   "ctx":"Checkpointer","msg":"WiredTiger message","attr":{"message":{"ts_sec":1797697467,"ts_usec":329005,"thread":"1:0xffffb5dbebc0","session_name":"WT_SESSION.checkpoint","category":"WT_VERB_CHECKPOINT_PROGRESS","category_id":6,"verbose_level":"DEBUG","verbose_level_id":1,"msg":"saving checkpoint snapshot min: 33, snapshot max: 33 snapshot count: 0, oldest timestamp: (0, 0) , meta checkpoint timestamp: (0, 0) base write gen: 1"}}}
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: [PCF] NFInstance associated [85693dd0-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2498)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:80] (../lib/sbi/context.c:2503)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: [npcf-am-policy-control] NFService associated [8569af9a-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: [npcf-smpolicycontrol] NFService associated [8569b206-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: [npcf-policyauthorization] NFService associated [8569b24c-fbc8-41f1-aee0-6155b358bdb4] (../lib/sbi/context.c:2138)
+nrf      | [32m12/19 16:23:27.559[0m: [[33msbi[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../lib/sbi/context.c:2141)
+nrf      | [32m12/19 16:23:27.560[0m: [[33mnrf[0m] [1;32mINFO[0m: [85693dd0-fbc8-41f1-aee0-6155b358bdb4] NF registered [Heartbeat:10s] (../src/nrf/nf-sm.c:208)
+nrf      | [32m12/19 16:23:27.571[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:27.572[0m: [[33mnrf[0m] [1;32mINFO[0m: [856caa9c-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.572047+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:27.572[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:27.572[0m: [[33mnrf[0m] [1;32mINFO[0m: [856cbdd4-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.572367+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)
+nrf      | [32m12/19 16:23:27.572[0m: [[33mnrf[0m] [1;32mINFO[0m: Setup NF EndPoint(addr) [10.10.0.17:7777] (../src/nrf/nnrf-handler.c:665)
+nrf      | [32m12/19 16:23:27.572[0m: [[33mnrf[0m] [1;32mINFO[0m: [856cc5cc-fbc8-41f1-aa46-ed780d82786f] Subscription created until 2026-12-20T16:23:27.572664+00:00 [duration:86400000000,validity:86400.000000] (../src/nrf/nnrf-handler.c:693)

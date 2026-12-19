@@ -1,0 +1,28 @@
+NAME      IMAGE            COMMAND                  SERVICE   CREATED          STATUS          PORTS
+amf       open5gs:local    "open5gs-amfd -c /et…"   amf       8 minutes ago    Up 8 minutes    
+ausf      open5gs:local    "open5gs-ausfd -c /e…"   ausf      8 minutes ago    Up 8 minutes    
+bsf       open5gs:local    "open5gs-bsfd -c /et…"   bsf       8 minutes ago    Up 8 minutes    
+gnb       ueransim:local   "nr-gnb -c /config/g…"   gnb       54 seconds ago   Up 54 seconds   
+mongodb   mongo:6.0        "docker-entrypoint.s…"   mongodb   8 minutes ago    Up 8 minutes    27017/tcp
+nrf       open5gs:local    "open5gs-nrfd -c /et…"   nrf       8 minutes ago    Up 8 minutes    
+nssf      open5gs:local    "open5gs-nssfd -c /e…"   nssf      8 minutes ago    Up 8 minutes    
+pcf       open5gs:local    "open5gs-pcfd -c /et…"   pcf       8 minutes ago    Up 8 minutes    
+smf       open5gs:local    "open5gs-smfd -c /et…"   smf       8 minutes ago    Up 8 minutes    
+udm       open5gs:local    "open5gs-udmd -c /et…"   udm       8 minutes ago    Up 8 minutes    
+udr       open5gs:local    "open5gs-udrd -c /et…"   udr       8 minutes ago    Up 8 minutes    
+ue        ueransim:local   "nr-ue -c /config/ue…"   ue        54 seconds ago   Up 54 seconds   
+upf       open5gs:local    "/bin/bash /scripts/…"   upf       8 minutes ago    Up 8 minutes    
+NAME      IMAGE            COMMAND                  SERVICE   CREATED              STATUS              PORTS
+amf       open5gs:local    "open5gs-amfd -c /et…"   amf       9 minutes ago        Up 9 minutes        
+ausf      open5gs:local    "open5gs-ausfd -c /e…"   ausf      9 minutes ago        Up 9 minutes        
+bsf       open5gs:local    "open5gs-bsfd -c /et…"   bsf       9 minutes ago        Up 9 minutes        
+gnb       ueransim:local   "nr-gnb -c /config/g…"   gnb       About a minute ago   Up About a minute   
+mongodb   mongo:6.0        "docker-entrypoint.s…"   mongodb   9 minutes ago        Up 9 minutes        27017/tcp
+nrf       open5gs:local    "open5gs-nrfd -c /et…"   nrf       9 minutes ago        Up 9 minutes        
+nssf      open5gs:local    "open5gs-nssfd -c /e…"   nssf      9 minutes ago        Up 9 minutes        
+pcf       open5gs:local    "open5gs-pcfd -c /et…"   pcf       9 minutes ago        Up 9 minutes        
+smf       open5gs:local    "open5gs-smfd -c /et…"   smf       9 minutes ago        Up 9 minutes        
+udm       open5gs:local    "open5gs-udmd -c /et…"   udm       9 minutes ago        Up 9 minutes        
+udr       open5gs:local    "open5gs-udrd -c /et…"   udr       9 minutes ago        Up 9 minutes        
+ue        ueransim:local   "nr-ue -c /config/ue…"   ue        About a minute ago   Up About a minute   
+upf       open5gs:local    "/bin/bash /scripts/…"   upf       9 minutes ago        Up 9 minutes        

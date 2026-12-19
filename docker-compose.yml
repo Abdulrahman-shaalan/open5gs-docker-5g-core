@@ -1,0 +1,128 @@
+# Open5GS 5G Core - containerized (CENG 452 Term Project 1.c)
+# Each Network Function runs in its own container, built from the same image.
+
+x-open5gs: &open5gs
+  image: open5gs:local
+  restart: unless-stopped
+  volumes:
+    - ./configs:/etc/open5gs/custom:ro
+
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: mongodb
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.2
+
+  nrf:
+    <<: *open5gs
+    container_name: nrf
+    command: ["open5gs-nrfd", "-c", "/etc/open5gs/custom/nrf.yaml"]
+    depends_on: [mongodb]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.10
+
+  amf:
+    <<: *open5gs
+    container_name: amf
+    command: ["open5gs-amfd", "-c", "/etc/open5gs/custom/amf.yaml"]
+    depends_on: [nrf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.11
+
+  smf:
+    <<: *open5gs
+    container_name: smf
+    command: ["open5gs-smfd", "-c", "/etc/open5gs/custom/smf.yaml"]
+    depends_on: [nrf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.12
+
+  ausf:
+    <<: *open5gs
+    container_name: ausf
+    command: ["open5gs-ausfd", "-c", "/etc/open5gs/custom/ausf.yaml"]
+    depends_on: [nrf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.14
+
+  udm:
+    <<: *open5gs
+    container_name: udm
+    command: ["open5gs-udmd", "-c", "/etc/open5gs/custom/udm.yaml"]
+    depends_on: [nrf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.15
+
+  udr:
+    <<: *open5gs
+    container_name: udr
+    command: ["open5gs-udrd", "-c", "/etc/open5gs/custom/udr.yaml"]
+    depends_on: [nrf, mongodb]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.16
+
+  pcf:
+    <<: *open5gs
+    container_name: pcf
+    command: ["open5gs-pcfd", "-c", "/etc/open5gs/custom/pcf.yaml"]
+    depends_on: [nrf, mongodb]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.17
+
+  nssf:
+    <<: *open5gs
+    container_name: nssf
+    command: ["open5gs-nssfd", "-c", "/etc/open5gs/custom/nssf.yaml"]
+    depends_on: [nrf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.18
+
+  bsf:
+    <<: *open5gs
+    container_name: bsf
+    command: ["open5gs-bsfd", "-c", "/etc/open5gs/custom/bsf.yaml"]
+    depends_on: [nrf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.19
+
+  upf:
+    <<: *open5gs
+    container_name: upf
+    entrypoint: ["/bin/bash", "/scripts/upf-entrypoint.sh"]
+    command: []
+    volumes:
+      - ./configs:/etc/open5gs/custom:ro
+      - ./scripts:/scripts:ro
+    cap_add: [NET_ADMIN]
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    sysctls:
+      - net.ipv4.ip_forward=1
+    depends_on: [smf]
+    networks:
+      open5gs:
+        ipv4_address: 10.10.0.13
+
+networks:
+  open5gs:
+    name: open5gs
+    ipam:
+      config:
+        - subnet: 10.10.0.0/24
+
+volumes:
+  mongo-data:
